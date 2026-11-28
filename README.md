@@ -48,6 +48,6 @@ git clone https://github.com/xidoct/shoeflow-15s-prompt-skill.git hypit-prompt
 
 ## 许可与版本
 
-保留仓库现有 [MIT许可证](LICENSE)。指南原文为用户提供的第三方参考资料，其内容权利归原作者。
+本仓库采用 [Hypit Open Source License](LICENSE)，即以 Apache License 2.0 为基础并附加 Hypit 的使用、分发和标识限制，不是 MIT 许可证。视频及其他通过 Hypit 创建的输出归你所有；第三方模型和服务可能有自己的条款。指南原文为用户提供的第三方参考资料，其内容权利归原作者。
 
 旧版15秒口播分镜网页工具已从当前版本移除，历史版本仍可通过Git提交记录找回。

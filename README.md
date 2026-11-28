@@ -9,7 +9,7 @@
 将仓库下载到支持技能目录的Agent环境，并将目录命名为 `hypit-prompt`，让Agent加载根目录的 [SKILL.md](SKILL.md)。也可以克隆：
 
 ```bash
-git clone https://github.com/xidoct/shoeflow-15s-prompt-skill.git hypit-prompt
+git clone https://github.com/EthanJuen/hypit-prompt-skill.git hypit-prompt
 ```
 
 然后提供参考视频、产品图和需求，例如：
